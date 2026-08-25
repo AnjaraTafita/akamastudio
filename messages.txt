@@ -1,0 +1,3 @@
+[2026-08-25 10:26:23] Nom: Test | Email: test@example.com | Projet: Web | Budget: Non défini
+[2026-08-25 10:31:14] Nom: Test | Email: test@example.com | Projet: Web | Budget: Non défini
+[2026-08-25 10:31:45] Nom: Validation | Email: validation@example.com | Projet: Web | Budget: Non défini
